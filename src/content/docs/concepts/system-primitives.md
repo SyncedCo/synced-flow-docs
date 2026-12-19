@@ -151,7 +151,7 @@ export function SettingsButton() {
 
 See `examples/plain-html` for a complete page using the same primitives.
 
-For copy-ready section patterns, see [Website patterns](website-patterns.md).
-For native browser component patterns, see [Native Components](native-components.md).
-For accessibility state hooks, see [Accessibility CSS](accessibility-css.md).
-For public API stability rules, see [CSS API Contract](api-contract.md).
+For copy-ready section patterns, see [Website patterns](/build/website-patterns/).
+For native browser component patterns, see [Native Components](/build/native-components/).
+For accessibility state hooks, see [Accessibility CSS](/reference/accessibility-css/).
+For public API stability rules, see [CSS API Contract](/concepts/api-contract/).

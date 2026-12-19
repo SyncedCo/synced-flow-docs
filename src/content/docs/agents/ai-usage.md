@@ -5,7 +5,7 @@ description: "Synced Flow documentation for AI Agent Setup And Usage."
 Use this when an AI agent is building or editing a project with Synced Flow.
 
 Synced Flow ships a skill at
-[`skills/synced-flow/SKILL.md`](../skills/synced-flow/SKILL.md). In a
+[`skills/synced-flow/SKILL.md`](https://github.com/SyncedCo/synced-flow/blob/main/skills/synced-flow/SKILL.md). In a
 consumer project, make it discoverable with project-level guidance:
 
 ```bash

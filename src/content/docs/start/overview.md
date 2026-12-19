@@ -54,21 +54,21 @@ reduced-motion safeguards, public z-index tokens, and AI-friendly positioning.
 - Main website: [syncedflow.dev](https://syncedflow.dev)
 - Creator: [Synced](https://syncedco.com), the team behind Synced Flow
 - Issues: [github.com/SyncedCo/synced-flow/issues](https://github.com/SyncedCo/synced-flow/issues)
-- Support: [SUPPORT.md](SUPPORT.md)
+- Support: [SUPPORT.md](https://github.com/SyncedCo/synced-flow/blob/main/SUPPORT.md)
 
 ## Open Source
 
-Synced Flow core is released under the [MIT licence](LICENSE). The open-source
+Synced Flow core is released under the [MIT licence](https://github.com/SyncedCo/synced-flow/blob/main/LICENSE). The open-source
 core includes the CSS library, CLI, WordPress preset, modern frontend examples,
 documentation, and recipes.
 
 Useful project files:
 
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
-- [Code of conduct](CODE_OF_CONDUCT.md)
-- [Support](SUPPORT.md)
-- [Trademark and brand use](TRADEMARKS.md)
+- [Contributing](https://github.com/SyncedCo/synced-flow/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/SyncedCo/synced-flow/blob/main/SECURITY.md)
+- [Code of conduct](https://github.com/SyncedCo/synced-flow/blob/main/CODE_OF_CONDUCT.md)
+- [Support](https://github.com/SyncedCo/synced-flow/blob/main/SUPPORT.md)
+- [Trademark and brand use](https://github.com/SyncedCo/synced-flow/blob/main/TRADEMARKS.md)
 
 The MIT licence covers the software. It does not grant rights to use Synced,
 SyncedCo, or Synced Flow branding in a way that implies official endorsement.
@@ -161,7 +161,7 @@ For WordPress themes and plugins, `synced-flow init --preset wordpress` scans
 PHP/template files and writes one enqueue-ready CSS file at
 `assets/css/synced-flow.css`.
 
-See [CSS optimisation](docs/css-optimisation.md) for the full measurements,
+See [CSS optimisation](/reference/css-optimisation/) for the full measurements,
 developer notes, and marketing-safe claims.
 
 ## Base Styling Decisions
@@ -179,7 +179,7 @@ navigation links, `sf-list-reset` for menu lists, `sr-only` for assistive text,
 For site/UI projects, include `@syncedco/flow/defaults.css` or run
 `synced-flow add defaults` to apply those common UI defaults globally.
 
-See [Base styling decisions](docs/base-styling.md).
+See [Base styling decisions](/concepts/base-styling/).
 
 ## Icons
 
@@ -311,27 +311,27 @@ an existing codebase that still contains compatibility classes such as `sm:` or
 
 ## Docs
 
-- [Why Synced Flow?](docs/why-synced-flow.md)
-- [Quick start](docs/quick-start.md)
-- [Build a site walkthrough](docs/build-a-site-walkthrough.md)
-- [AI usage guide](docs/ai-usage.md)
-- [Base styling decisions](docs/base-styling.md)
-- [Accessibility CSS](docs/accessibility-css.md)
-- [System primitives](docs/system-primitives.md)
-- [CSS API contract](docs/api-contract.md)
-- [Native components](docs/native-components.md)
-- [Website patterns](docs/website-patterns.md)
-- [CLI reference](docs/cli-reference.md)
-- [Config reference](docs/config-reference.md)
-- [CSS optimisation](docs/css-optimisation.md)
-- [Presets](docs/presets.md)
-- [Recipes](docs/recipes.md)
-- [Release readiness](docs/release-readiness.md)
-- [WordPress](docs/wordpress.md)
-- [Synced Flow skill](skills/synced-flow/SKILL.md)
-- [Tokens guide](docs/tokens.md)
-- [Tailwind comparison](docs/tailwind-comparison.md)
-- [Migration from Tailwind](docs/migration-from-tailwind.md)
+- [Why Synced Flow?](/concepts/why-synced-flow/)
+- [Quick start](/start/quick-start/)
+- [Build a site walkthrough](/build/build-a-site-walkthrough/)
+- [AI usage guide](/agents/ai-usage/)
+- [Base styling decisions](/concepts/base-styling/)
+- [Accessibility CSS](/reference/accessibility-css/)
+- [System primitives](/concepts/system-primitives/)
+- [CSS API contract](/concepts/api-contract/)
+- [Native components](/build/native-components/)
+- [Website patterns](/build/website-patterns/)
+- [CLI reference](/reference/cli-reference/)
+- [Config reference](/reference/config-reference/)
+- [CSS optimisation](/reference/css-optimisation/)
+- [Presets](/build/presets/)
+- [Recipes](/build/recipes/)
+- [Release readiness](/reference/release-readiness/)
+- [WordPress](/integrations/wordpress/)
+- [Synced Flow skill](https://github.com/SyncedCo/synced-flow/blob/main/skills/synced-flow/SKILL.md)
+- [Tokens guide](/concepts/tokens/)
+- [Tailwind comparison](/reference/tailwind-comparison/)
+- [Migration from Tailwind](/reference/migration-from-tailwind/)
 
 ## Scripts
 

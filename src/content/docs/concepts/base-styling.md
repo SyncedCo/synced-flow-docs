@@ -93,7 +93,7 @@ feedback.
 
 Synced Flow also styles accessible states such as `[aria-invalid="true"]`,
 `[aria-disabled="true"]`, `[aria-busy="true"]`, `[aria-current="page"]`, and
-required-field markers. See [Accessibility CSS](accessibility-css.md) for the
+required-field markers. See [Accessibility CSS](/reference/accessibility-css/) for the
 markup contract.
 
 ## List Utilities

@@ -93,7 +93,7 @@ The generated core includes enough semantic variables for common website UI:
 - data accents: `--sf-colour-categorical-1` through
   `--sf-colour-categorical-6`
 
-For class-level usage, see [System primitives](system-primitives.md).
+For class-level usage, see [System primitives](/concepts/system-primitives/).
 
 Custom semantic colour names from `theme.colours`, such as `secondary` or
 `tertiary`, are emitted as CSS variables and can be consumed directly with

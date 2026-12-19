@@ -85,7 +85,7 @@ For JavaScript-powered menus or toggles, use real buttons and update
 styles those states for `.sf-button` and `.sf-nav__link`.
 
 For native dialog, popover, drawer, tooltip, tabs, and disclosure markup, see
-[Native Components](native-components.md). Synced Flow styles those browser
+[Native Components](/build/native-components/). Synced Flow styles those browser
 primitives but does not ship JavaScript components.
 
 ## Alerts And Status
