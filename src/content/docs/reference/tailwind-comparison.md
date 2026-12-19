@@ -31,7 +31,7 @@ type, spacing, layout primitives, and container-aware component CSS.
 
 For CSS size, Synced Flow favours modular layer imports and source-scanned
 utility generation rather than shipping a large universal utility file. See
-[CSS optimisation](css-optimisation.md) for current size measurements and
+[CSS optimisation](/reference/css-optimisation/) for current size measurements and
 marketing-safe claims.
 
 Responsive variants such as `sm:` and `lg:` are available only as an explicit

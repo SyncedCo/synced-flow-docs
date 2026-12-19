@@ -21,7 +21,7 @@ The WordPress preset:
 - enables `includeCore`
 - writes `assets/css/synced-flow.css`
 
-See [`examples/wordpress`](../examples/wordpress) for a lean block theme style
+See [`examples/wordpress`](https://github.com/SyncedCo/synced-flow/tree/main/examples/wordpress) for a lean block theme style
 template with `theme.json`, template parts, PHP patterns, enqueue code, and an
 enqueue-ready generated CSS output.
 

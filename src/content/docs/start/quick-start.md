@@ -111,16 +111,16 @@ Keep `utilities.css` out unless the project uses static helpers such as
 `sf-full-bleed`. The generated CSS file already emits source-scanned utility
 classes.
 
-For the supported starter surface, see [System primitives](system-primitives.md).
+For the supported starter surface, see [System primitives](/concepts/system-primitives/).
 It lists the tokens, layout classes, component classes, and utility helpers that
 can build a basic website before project-specific CSS is needed.
-For copy-ready website sections, see [Website patterns](website-patterns.md).
+For copy-ready website sections, see [Website patterns](/build/website-patterns/).
 For native dialog, popover, disclosure, drawer, tooltip, tabs, and scroll
-patterns, see [Native Components](native-components.md).
+patterns, see [Native Components](/build/native-components/).
 For accessible state styling and markup hooks, see
-[Accessibility CSS](accessibility-css.md).
-For the stable public surface, see [CSS API Contract](api-contract.md).
-For a full project flow, see [Build a site walkthrough](build-a-site-walkthrough.md).
+[Accessibility CSS](/reference/accessibility-css/).
+For the stable public surface, see [CSS API Contract](/concepts/api-contract/).
+For a full project flow, see [Build a site walkthrough](/build/build-a-site-walkthrough/).
 
 ## Base Defaults
 

@@ -13,8 +13,8 @@ pnpm exec synced-flow init --preset next --theme synced --agents
 ```
 
 Use the closest preset: `next`, `astro`, `vite`, `wordpress`, or `plain`.
-For WordPress, see [WordPress](wordpress.md) and the
-[`examples/wordpress`](../examples/wordpress) template.
+For WordPress, see [WordPress](/integrations/wordpress/) and the
+[`examples/wordpress`](https://github.com/SyncedCo/synced-flow/tree/main/examples/wordpress) template.
 
 `--agents` adds a project-level `AGENTS.md` Synced Flow section so AI coding
 agents can find the packaged skill and the right CLI checks. Existing projects

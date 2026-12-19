@@ -3,7 +3,7 @@ title: "Recipes"
 description: "Synced Flow documentation for Recipes."
 ---
 These recipes are copy-ready starting points. They intentionally compose the
-public API from [System primitives](system-primitives.md) and avoid one-off page
+public API from [System primitives](/concepts/system-primitives/) and avoid one-off page
 CSS.
 
 ## CLI Recipe Catalog
