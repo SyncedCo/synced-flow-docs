@@ -2,6 +2,11 @@
 title: "Quick Start"
 description: "Synced Flow documentation for Quick Start."
 ---
+
+**How do I add Flow to an existing site?**
+
+Install the package, initialise the theme and import the CSS at your application entry point. Try it on one page first, then check the generated styles before extending it to other routes. See the [integration presets](/build/presets/).
+
 Synced Flow is a small fluid CSS system for projects that want strong design
 tokens, generated utility CSS, and no default dependency on viewport breakpoints.
 

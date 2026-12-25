@@ -2,6 +2,11 @@
 title: "Native Components"
 description: "Synced Flow documentation for Native Components."
 ---
+
+**Should I use a dialog or a disclosure?**
+
+Use a dialog when a task needs its own focused interaction. Use a disclosure for optional information people can expand while continuing to read the surrounding page. See the [keyboard checks](/reference/accessibility-css/).
+
 Synced Flow styles modern browser primitives instead of shipping JavaScript
 components. These patterns are progressive enhancements: use the native markup
 first, then add tiny project or example JavaScript only where state sync is

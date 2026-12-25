@@ -1,9 +1,10 @@
 // @ts-check
+import { site } from './site.mjs'
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-	site: 'https://docs.syncedflow.dev',
+	site,
 	integrations: [
 		starlight({
 			title: 'Synced Flow',
@@ -15,6 +16,7 @@ export default defineConfig({
 				alt: 'Synced Flow',
 			},
 			components: {
+				Footer: './src/components/ProjectFooter.astro',
 				SocialIcons: './src/components/SocialIcons.astro',
 			},
 			customCss: ['./src/styles/synced-flow-brand.css'],
@@ -28,49 +30,6 @@ export default defineConfig({
 					icon: 'github',
 					label: 'GitHub',
 					href: 'https://github.com/SyncedCo/synced-flow',
-				},
-			],
-			head: [
-				{ tag: 'meta', attrs: { name: 'robots', content: 'index, follow' } },
-				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.syncedflow.dev/og-image.svg' } },
-				{ tag: 'meta', attrs: { property: 'og:image:type', content: 'image/svg+xml' } },
-				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
-				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
-				{ tag: 'meta', attrs: { property: 'og:image:alt', content: 'Synced Flow documentation' } },
-				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.syncedflow.dev/og-image.svg' } },
-				{
-					tag: 'script',
-					attrs: { type: 'application/ld+json' },
-					content: JSON.stringify({
-						'@context': 'https://schema.org',
-						'@graph': [
-							{
-								'@type': 'Organization',
-								'@id': 'https://docs.syncedflow.dev/#organization',
-								name: 'SyncedCo',
-								url: 'https://syncedco.com',
-							},
-							{
-								'@type': 'WebSite',
-								'@id': 'https://docs.syncedflow.dev/#website',
-								name: 'Synced Flow Documentation',
-								url: 'https://docs.syncedflow.dev',
-								publisher: { '@id': 'https://docs.syncedflow.dev/#organization' },
-							},
-							{
-								'@type': 'SoftwareApplication',
-								name: 'Synced Flow',
-								softwareVersion: '0.3.1',
-								applicationCategory: 'DeveloperApplication',
-								operatingSystem: 'Any',
-								url: 'https://docs.syncedflow.dev',
-								creator: { '@id': 'https://docs.syncedflow.dev/#organization' },
-								codeRepository: 'https://github.com/SyncedCo/synced-flow',
-								license: 'https://github.com/SyncedCo/synced-flow/blob/main/LICENSE',
-								description: 'AI-friendly fluid CSS design system for brand-consistent websites, agency builds, and modern frontend projects.',
-							},
-						],
-					}),
 				},
 			],
 			sidebar: [

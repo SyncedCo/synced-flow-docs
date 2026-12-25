@@ -2,6 +2,11 @@
 title: "Tailwind Migration Context"
 description: "Synced Flow documentation for Tailwind Migration Context."
 ---
+
+**When would I choose Flow for a new project?**
+
+Choose Flow when you want to share fluid layout rules and branded components across projects. Compare a familiar screen in both systems before estimating the work to move an existing product. See the [migration steps](/reference/migration-from-tailwind/).
+
 Tailwind CSS is referenced here only to help teams migrate existing projects.
 Synced Flow is an independent fluid CSS system, not a Tailwind copy,
 compatibility layer, or one-for-one feature replacement.

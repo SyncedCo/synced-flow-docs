@@ -2,6 +2,11 @@
 title: "CSS API Contract"
 description: "Synced Flow documentation for CSS API Contract."
 ---
+
+**What can I safely reuse in a template?**
+
+Build against documented classes, attributes and theme options. Check any generated selector against the public reference before treating it as a reusable part of a theme. See the [CLI reference](/reference/cli-reference/).
+
 Synced Flow is small enough to read, but projects still need to know which
 parts are safe to rely on. Treat this page as the public CSS contract for the
 0.x line.

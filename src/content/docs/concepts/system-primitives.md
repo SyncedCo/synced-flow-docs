@@ -2,6 +2,11 @@
 title: "System Primitives"
 description: "Synced Flow documentation for System Primitives."
 ---
+
+**Should I start with a stack or a cluster?**
+
+Use a stack for a vertical sequence such as a heading, paragraph and form. Use a cluster for a group of related controls that can wrap together as space changes. See the [page patterns](/build/website-patterns/).
+
 Synced Flow is meant to cover the common styling decisions needed for a basic
 modern website before a developer reaches for project-specific CSS.
 

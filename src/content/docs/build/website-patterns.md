@@ -2,6 +2,11 @@
 title: "Website Patterns"
 description: "Synced Flow documentation for Website Patterns."
 ---
+
+**Which pattern fits a product comparison?**
+
+Start with a product page for one offer or a repeated card layout for several choices. Check that names, prices and actions stay together when a long description wraps. See the [page recipes](/build/recipes/).
+
 Synced Flow pattern classes cover common website sections without turning the
 system into a large utility framework. Use them as semantic building blocks, then
 override tokens for brand-specific decisions.

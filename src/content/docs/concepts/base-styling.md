@@ -2,6 +2,11 @@
 title: "Base Styling Decisions"
 description: "Synced Flow documentation for Base Styling Decisions."
 ---
+
+**Can I keep the existing site defaults?**
+
+Yes. Import the layers the page needs and leave the optional defaults out. Test body text, links, lists and form controls in a scoped section before changing site-wide styles. See the [accessible CSS](/reference/accessibility-css/).
+
 Synced Flow uses a conservative reset and modern base layer. The goal is to
 make new projects consistent without hiding important browser affordances.
 

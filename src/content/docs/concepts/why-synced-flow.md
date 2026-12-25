@@ -2,6 +2,11 @@
 title: "Why Synced Flow?"
 description: "Synced Flow documentation for Why Synced Flow?."
 ---
+
+**How can an agency reuse layouts across brands?**
+
+Keep a common set of layout and component classes across client projects. Define each brand through its theme and check the same component with short labels, long labels and different content. See the [theme configuration](/reference/config-reference/).
+
 AI can build front ends quickly. The harder problem is keeping those front ends consistent once a project has more than one page, one template, one developer, or one coding agent.
 
 Synced Flow exists for that gap.

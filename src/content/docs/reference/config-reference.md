@@ -2,6 +2,11 @@
 title: "Config Reference"
 description: "Synced Flow documentation for Config Reference."
 ---
+
+**Where should I change a brand colour?**
+
+Edit the theme in your Flow configuration, rebuild the CSS and inspect a component that uses the colour. If several brands share a page, check the theme scope as well. See the [token layers](/concepts/tokens/).
+
 Create `synced-flow.config.mjs` in the project root.
 
 ```js

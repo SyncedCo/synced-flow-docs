@@ -2,6 +2,11 @@
 title: "Presets"
 description: "Synced Flow documentation for Presets."
 ---
+
+**Which preset should I initialise?**
+
+Choose the preset for the framework that renders the page. Verify the source paths and output location against the actual project, especially when templates live in a separate package. See the [Vite setup](/integrations/vite/).
+
 Synced Flow ships a small set of theme presets. They are intentionally small:
 fonts, semantic colours, layout defaults, and component token adjustments. The
 same public primitives should work across every preset.

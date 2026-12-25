@@ -2,6 +2,11 @@
 title: "WordPress"
 description: "Synced Flow documentation for WordPress."
 ---
+
+**How does Flow reach a WordPress page?**
+
+Build CSS during theme or plugin development and enqueue the resulting file through WordPress. Include PHP templates in the source scan so their class names reach the stylesheet. See the [configuration options](/reference/config-reference/).
+
 Synced Flow can be used in WordPress themes and plugins without asking
 WordPress to resolve npm CSS imports in the browser.
 

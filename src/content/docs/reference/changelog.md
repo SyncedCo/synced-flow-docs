@@ -3,6 +3,8 @@ title: "Changelog"
 description: "Release notes for Synced Flow."
 ---
 
+This release history covers earlier versions of Synced Flow. Check the [project changelog](https://github.com/SyncedCo/synced-flow/blob/main/CHANGELOG.md) for later releases.
+
 ## 0.3.1 - 2026-06-13
 
 - Fix mobile app drawer scrolling by giving the drawer sidebar a viewport block size.

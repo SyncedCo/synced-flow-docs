@@ -2,6 +2,11 @@
 title: "Recipes"
 description: "Synced Flow documentation for Recipes."
 ---
+
+**How do I adapt a recipe for a client?**
+
+Pick the closest page in the catalogue and copy its markup. Replace the sample content and set the brand in the theme. Test a narrow container before adjusting the layout. See the [site walkthrough](/build/build-a-site-walkthrough/).
+
 These recipes are copy-ready starting points. They intentionally compose the
 public API from [System primitives](/concepts/system-primitives/) and avoid one-off page
 CSS.

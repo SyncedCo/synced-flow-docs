@@ -2,6 +2,11 @@
 title: "Build A Site Walkthrough"
 description: "Synced Flow documentation for Build A Site Walkthrough."
 ---
+
+**What should I prepare before building a page?**
+
+Gather the copy, brand colours, type choices and examples of unusually long content. Use the walkthrough to turn those inputs into a theme, a page recipe and a verified CSS build. See the [starter recipes](/build/recipes/).
+
 This walkthrough shows the intended real-world flow for a new website: theme
 decisions first, then recipes, then verification.
 

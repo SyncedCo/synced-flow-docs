@@ -2,6 +2,11 @@
 title: "Migration From Tailwind"
 description: "Synced Flow documentation for Migration From Tailwind."
 ---
+
+**Which classes should I migrate first?**
+
+Start with a repeated layout such as a row of actions. Replace the whole arrangement with a Flow primitive, check wrapping at narrow widths and then review the remaining spacing and colour utilities. See the [layout primitives](/concepts/system-primitives/).
+
 Synced Flow is not a one-for-one Tailwind replacement. The useful migration
 path is to keep class names complete, move project identity into tokens, and
 replace breakpoint-heavy layout with fluid primitives over time.

@@ -2,7 +2,7 @@
 title: "Tokens Guide"
 description: "Synced Flow documentation for Tokens Guide."
 ---
-Synced Flow uses a three-layer token model.
+Synced Flow uses a three-layer token model. Primitive values feed semantic roles, which supply the values used by individual components.
 
 ```text
 Primitive -> Semantic -> Component

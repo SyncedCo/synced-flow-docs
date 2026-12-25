@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="48" fill="#05070b"/>
+  <g transform="translate(151 126)">
+    <circle cx="75" cy="190" r="42" fill="#ff3d00"/>
+    <circle cx="275" cy="70" r="42" fill="#ffffff"/>
+    <circle cx="475" cy="190" r="42" fill="#ff3d00"/>
+    <circle cx="275" cy="310" r="42" fill="#ffffff"/>
+    <path d="M116 188C176 180 213 116 240 88" stroke="#ff3d00" stroke-width="34" stroke-linecap="round"/>
+    <path d="M310 88C343 116 374 180 434 188" stroke="#ffffff" stroke-opacity=".96" stroke-width="34" stroke-linecap="round"/>
+    <path d="M434 192C374 200 343 264 310 292" stroke="#ff3d00" stroke-width="34" stroke-linecap="round"/>
+    <path d="M240 292C213 264 176 200 116 192" stroke="#ffffff" stroke-opacity=".96" stroke-width="34" stroke-linecap="round"/>
+  </g>
+  <text x="150" y="504" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-4.5">Synced Flow</text>
+  <rect x="152" y="532" width="366" height="6" rx="3" fill="#ff3d00"/>
+</svg>

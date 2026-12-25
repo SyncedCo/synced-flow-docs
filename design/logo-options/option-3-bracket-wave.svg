@@ -1,0 +1,10 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="48" fill="#f8f8f6"/>
+  <g transform="translate(150 145)">
+    <path d="M149 34H72C49 34 31 52 31 75V315C31 338 49 356 72 356H149" stroke="#0b0d12" stroke-width="42" stroke-linecap="round"/>
+    <path d="M401 34H478C501 34 519 52 519 75V315C519 338 501 356 478 356H401" stroke="#0b0d12" stroke-width="42" stroke-linecap="round"/>
+    <path d="M112 206C166 112 223 112 276 206C330 300 387 300 440 206" stroke="#ff3d00" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="150" y="505" fill="#0b0d12" font-family="Inter, Arial, sans-serif" font-size="90" font-weight="850" letter-spacing="-5">Synced Flow</text>
+  <text x="650" y="506" fill="#ff3d00" font-family="JetBrains Mono, monospace" font-size="35" font-weight="700">.css</text>
+</svg>

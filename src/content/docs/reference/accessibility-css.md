@@ -2,6 +2,11 @@
 title: "Accessibility CSS"
 description: "Synced Flow documentation for Accessibility CSS."
 ---
+
+**How do I check a keyboard interaction?**
+
+Tab through the controls in order. Look for visible focus and make sure each field has an accessible name. Open a dialog, press Escape and check where focus returns. See the [native components](/build/native-components/).
+
 Synced Flow does not run accessibility audits. It provides CSS affordances so
 semantic HTML and ARIA states are visible, consistent, and easy to compose.
 

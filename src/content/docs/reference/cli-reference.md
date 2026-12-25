@@ -2,6 +2,8 @@
 title: "CLI Reference"
 description: "Synced Flow documentation for CLI Reference."
 ---
+The Synced Flow CLI sets up a project, generates CSS from source files and checks the resulting design system. Start with [Quick start](/start/quick-start/) for installation.
+
 ## init
 
 Scaffold Synced Flow into a project.

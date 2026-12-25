@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="48" fill="#ffffff"/>
+  <g transform="translate(150 166)">
+    <path d="M70 149C70 83 121 30 188 30H336C368 30 394 56 394 88C394 120 368 146 336 146H188C154 146 128 172 128 206C128 240 154 266 188 266H402" stroke="#ff3d00" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M382 30H244C212 30 186 56 186 88C186 120 212 146 244 146H392C459 146 510 199 510 265C510 331 459 384 392 384H94" stroke="#0b0d12" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="150" y="475" fill="#0b0d12" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-4">Synced Flow</text>
+  <text x="155" y="526" fill="#586174" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="1.5">FLUID CSS SYSTEM</text>
+</svg>

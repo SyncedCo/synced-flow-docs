@@ -2,6 +2,11 @@
 title: "AI Agent Setup And Usage"
 description: "Synced Flow documentation for AI Agent Setup And Usage."
 ---
+
+**How should I brief a coding agent?**
+
+Give the agent the project’s theme and a specific task. Ask it to inspect the installed catalogue, use complete class names and run the build and lint checks before handing back the page. See the [public API contract](/concepts/api-contract/).
+
 Use this when an AI agent is building or editing a project with Synced Flow.
 
 Synced Flow ships a skill at
